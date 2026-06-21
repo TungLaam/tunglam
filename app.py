@@ -44,7 +44,7 @@ def xu_ly_va_doc(van_ban_nhap, ten_giong_doc, toc_do, gap_min_ms, gap_max_ms, xo
         danh_sach_cau = new_danh_sach
 
     speaker_id = VOICES[ten_giong_doc]
-    voicevox_url = "http://127.0.0.1:50021"
+    voicevox_url = "http://localhost::50021"
     session = requests.Session()
 
     try:
